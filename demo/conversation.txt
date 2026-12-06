@@ -1,0 +1,16 @@
+# Lucid Dreaming Chatbot: scripted demo conversation
+# The first line is the dreamer's name. The next five lines are the
+# article's five sample input/output pairs, verbatim. Then one story
+# request, one dream scenario request, one nested dream request, one
+# unknown question, and the quit exit.
+Alex
+What is lucid dreaming?
+What are the benefits of lucid dreaming?
+How can I learn lucid dreaming?
+I had a lucid dream last night where I was flying. It was amazing!
+I'm having trouble learning lucid dreaming. Any tips?
+Tell me a story
+Give me a dream scenario
+Give me a dream within a dream
+What is the capital of France?
+quit
